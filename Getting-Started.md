@@ -1,7 +1,7 @@
 After you have set up your IDE and created a Maven project you can start by adding Implify to your project.
 
 For Maven add this to your pom.xml under dependencies:
-```
+```xml
 <dependency>
     <groupId>net.scrumplex</groupId>
     <assemblyId>implify</assemblyId>
@@ -10,20 +10,20 @@ For Maven add this to your pom.xml under dependencies:
 ```
 
 Now we can start by creating our Implify instance:
-```
+```java
 int port = 8080;
 String identifier = "default"; // This string is used to seperate multiple instances. Used for thread names and exceptions.
 ImplifyServer implifyServer = new ImplifyServer(port, "identifier");
 ```
 
 Optionally we can set a LogLevel, so we can see debug messages:
-```
+```java
 implifyServer.setLogLevel(Level.ALL); // java.util.logging.Level
 ```
 
 After that we can already start out instance:
-```
-...
+```java
+// ...
 try {
     implifyServer.start();
 } catch (ImplifyException e) { // All exceptions occurring while starting are wrapped in this ImplifyException
