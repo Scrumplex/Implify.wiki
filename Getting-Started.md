@@ -34,4 +34,4 @@ try {
 Now if you go to `http://localhost:8080` in your browser you will see something similiar to this:
 ![Screenshot of default page](https://i.gyazo.com/328eb1271bc2ab1b2ee6da42a008ff77.png)
 
-For configuraing HTTPHandlers refer to [this](#) post.
+For configuring HTTPHandlers refer to [this](Configuring-a-HTTPHandler) post.
