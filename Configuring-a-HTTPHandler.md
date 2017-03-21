@@ -2,7 +2,7 @@ After you have successfully started your HTTP Server you can now create a HTTPHa
 
 ## 1. Using a filesystem handler
 If you just want to display files located in a folder you can use the preshipped `FileSystemHTTPHandler` by using the following code:
-```
+```java
 // ImplifyServer implifyServer = ...;
 // ...
 File workingDir = new File("").getAbsoluteFile(); //Gets program's working dir
